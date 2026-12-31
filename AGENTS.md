@@ -24,7 +24,9 @@ AI エージェントと開発者のための共通規約です。コードや�
 ├── docs/
 │   ├── SPEC.md                # 実装済みの機能・設定・GPU データの仕様
 │   ├── DECISIONS.md           # 設計判断、Non-Goals、バックログ
-│   └── VERIFY.md              # 変更後の確認手順
+│   ├── VERIFY.md              # 変更後の確認手順
+│   ├── demo/                  # README 用デモの録画シナリオ
+│   └── images/                # README に載せるデモ GIF
 ├── scripts/
 │   ├── verify.mjs             # npm run verify の本体（画面操作と、非対応環境の再現）
 │   ├── verify-page.ts         # verify.html で動く、シェーダーと計算結果の検証

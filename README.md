@@ -4,6 +4,12 @@
 
 A simulator that computes the motion of up to 500,000 particles on the GPU and draws them in real time, entirely in the browser.
 
+<!-- readme-demo:demo:start -->
+
+![Demo: drag to attract particles, then switch presets in the WebGPU particle simulator](docs/images/demo.gif)
+
+<!-- readme-demo:demo:end -->
+
 ## Features
 
 - **Particles computed on the GPU**: every frame, WebGPU compute shaders (WGSL) update the position and velocity of every particle. No 3D or physics library is used; all the math and shaders are written from scratch.
