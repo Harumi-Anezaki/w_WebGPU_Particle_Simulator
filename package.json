@@ -1,0 +1,21 @@
+{
+  "name": "webgpu-particle-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GPU particle simulator that runs entirely in the browser (WebGPU compute shaders with a WebGL2 fallback)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

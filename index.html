@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="数十万個の粒子を GPU で計算して描く、ブラウザ完結のシミュレーター" />
+    <meta name="theme-color" content="#07070f" />
+    <title>WebGPU Particle Simulator</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307070f'/%3E%3Ccircle cx='11' cy='13' r='4.5' fill='%238a3fd1'/%3E%3Ccircle cx='21.5' cy='19.5' r='3' fill='%23ffd9a0'/%3E%3Ccircle cx='22' cy='9' r='1.4' fill='%23ff5f8f'/%3E%3Ccircle cx='9' cy='23' r='1.4' fill='%23ff5f8f'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main id="stage" class="stage"><p class="loading">シェーダーを準備しています…</p></main>
+    <noscript>このアプリを動かすには JavaScript を有効にしてください。</noscript>
+    <script>
+      // ファイルを直接開いた時は、ブラウザの制限で main.ts が読み込まれないので、ここで知らせる
+      if (location.protocol === 'file:') {
+        document.querySelector('.loading').textContent =
+          'ファイルを直接開いても動きません。README の手順で起動し、http://localhost で始まる URL を開いてください。';
+      }
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

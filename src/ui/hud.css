@@ -1,0 +1,52 @@
+/* ---- 常時表示（左上） ---- */
+
+.hud {
+  position: fixed;
+  top: max(var(--edge), env(safe-area-inset-top));
+  left: max(var(--edge), env(safe-area-inset-left));
+  max-width: min(300px, calc(100vw - 2 * var(--edge)));
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 6px var(--backdrop), 0 0 2px var(--backdrop);
+  /* 表示の上からでもドラッグできるようにする */
+  pointer-events: none;
+}
+
+.hud-fps {
+  color: var(--text-dim);
+}
+
+.hud-fps strong {
+  color: var(--text);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.hud-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 12px;
+  margin-top: 8px;
+}
+
+.hud-list dt {
+  color: var(--text-dim);
+}
+
+.hud-backend {
+  font-weight: 600;
+}
+
+.hud-fallback {
+  margin-top: 8px;
+  color: var(--text-dim);
+}
+
+.hud-notice:not(:empty) {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--warning);
+  border-radius: 4px;
+  background: var(--surface);
+  text-shadow: none;
+}

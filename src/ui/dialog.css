@@ -1,0 +1,66 @@
+/* ---- 診断・停止の画面 ---- */
+
+.dialog-layer {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--edge);
+  overflow-y: auto;
+  background: rgb(0 0 0 / 60%);
+}
+
+.dialog {
+  display: grid;
+  gap: 16px;
+  width: min(560px, 100%);
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #15161c;
+}
+
+.dialog h1 {
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.dialog h2 {
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.dialog .button {
+  justify-self: start;
+}
+
+.step-group ul {
+  list-style: none;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.step-ok .step-result {
+  color: var(--text-dim);
+}
+
+.step-failed .step-result {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.step-detail,
+.step-advice {
+  grid-column: 1 / -1;
+  overflow-wrap: anywhere;
+}
+
+.step-detail {
+  color: var(--text-dim);
+}
